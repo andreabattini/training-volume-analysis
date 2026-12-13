@@ -1,0 +1,172 @@
+client_id,date,goal
+X001,2022-09-17,hypertrophy
+X001,2022-11-26,hypertrophy
+X002,2023-08-23,recomposition
+X002,2023-11-08,recomposition
+X002,2024-02-28,recomposition
+X002,2024-06-05,recomposition
+X002,2024-07-31,recomposition
+X003,2024-05-09,hypertrophy
+X003,2024-07-11,hypertrophy
+X003,2024-10-03,hypertrophy
+X003,2024-12-26,hypertrophy
+X003,2025-02-27,hypertrophy
+X004,2023-04-14,recomposition
+X004,2023-07-28,recomposition
+X004,2023-09-29,recomposition
+X004,2023-12-08,recomposition
+X004,2024-03-01,recomposition
+X004,2024-05-31,recomposition
+X005,2023-06-05,hypertrophy
+X005,2023-09-04,hypertrophy
+X005,2023-11-27,hypertrophy
+X006,2024-03-09,hypertrophy
+X006,2024-05-04,hypertrophy
+X006,2024-07-13,hypertrophy
+X006,2024-10-19,hypertrophy
+X007,2024-04-26,recomposition
+X007,2024-06-28,recomposition
+X007,2024-08-30,recomposition
+X007,2024-11-01,recomposition
+X007,2025-02-14,recomposition
+X007,2025-05-02,recomposition
+X008,2022-01-27,strength & performance
+X008,2022-04-21,strength & performance
+X008,2022-06-16,strength & performance
+X008,2022-08-18,strength & performance
+X008,2022-11-03,strength & performance
+X008,2023-02-09,strength & performance
+X009,2024-05-16,hypertrophy
+X009,2024-08-08,hypertrophy
+X010,2023-06-30,recomposition
+X010,2023-08-25,recomposition
+X010,2023-12-08,recomposition
+X010,2024-02-02,recomposition
+X010,2024-04-26,recomposition
+X011,2022-11-08,recomposition
+X011,2023-02-07,recomposition
+X011,2023-05-16,recomposition
+X011,2023-07-11,recomposition
+X011,2023-10-03,recomposition
+X011,2023-12-05,recomposition
+X012,2024-04-16,fat loss
+X012,2024-06-18,fat loss
+X012,2024-08-27,fat loss
+X012,2024-11-19,fat loss
+X013,2024-02-14,fat loss
+X013,2024-05-22,fat loss
+X013,2024-07-17,fat loss
+X013,2024-09-11,fat loss
+X013,2024-11-06,fat loss
+X013,2025-01-08,fat loss
+X014,2022-07-16,strength & performance
+X014,2022-09-17,strength & performance
+X014,2022-12-24,strength & performance
+X014,2023-02-18,strength & performance
+X015,2022-05-14,hypertrophy
+X015,2022-08-20,hypertrophy
+X015,2022-11-12,hypertrophy
+X015,2023-01-21,hypertrophy
+X016,2022-05-25,recomposition
+X016,2022-08-03,recomposition
+X016,2022-11-09,recomposition
+X017,2022-09-14,fat loss
+X017,2022-11-16,fat loss
+X018,2022-10-10,recomposition
+X018,2023-01-16,recomposition
+X018,2023-05-08,recomposition
+X018,2023-07-03,recomposition
+X018,2023-08-28,recomposition
+X019,2022-04-03,hypertrophy
+X019,2022-06-12,hypertrophy
+X019,2022-09-18,hypertrophy
+X019,2022-12-04,hypertrophy
+X020,2022-05-11,strength & performance
+X020,2022-08-24,strength & performance
+X020,2022-10-19,strength & performance
+X020,2022-12-14,strength & performance
+X021,2024-06-07,hypertrophy
+X021,2024-08-02,hypertrophy
+X021,2024-11-15,hypertrophy
+X021,2025-03-07,hypertrophy
+X021,2025-05-30,hypertrophy
+X022,2022-12-16,recomposition
+X022,2023-03-24,recomposition
+X022,2023-06-23,recomposition
+X022,2023-09-01,recomposition
+X022,2023-11-03,recomposition
+X022,2023-12-29,recomposition
+X023,2023-10-20,hypertrophy
+X023,2023-12-22,hypertrophy
+X023,2024-02-16,hypertrophy
+X023,2024-04-12,hypertrophy
+X023,2024-06-07,hypertrophy
+X024,2023-02-07,recomposition
+X024,2023-05-30,recomposition
+X024,2023-08-15,recomposition
+X025,2023-10-14,strength & performance
+X025,2024-01-06,strength & performance
+X025,2024-03-16,strength & performance
+X025,2024-05-18,strength & performance
+X025,2024-07-20,strength & performance
+X026,2022-05-24,strength & performance
+X026,2022-07-26,strength & performance
+X027,2023-08-13,hypertrophy
+X027,2023-10-08,hypertrophy
+X027,2024-01-14,hypertrophy
+X027,2024-03-10,hypertrophy
+X027,2024-06-02,hypertrophy
+X028,2023-07-03,fat loss
+X028,2023-09-11,fat loss
+X028,2023-12-18,fat loss
+X028,2024-02-19,fat loss
+X028,2024-05-27,fat loss
+X029,2024-05-19,recomposition
+X029,2024-08-18,recomposition
+X029,2024-10-20,recomposition
+X029,2024-12-22,recomposition
+X030,2022-07-15,hypertrophy
+X030,2022-10-07,hypertrophy
+X030,2022-12-02,hypertrophy
+X030,2023-03-17,hypertrophy
+X031,2023-07-27,recomposition
+X031,2023-10-05,recomposition
+X031,2024-01-11,recomposition
+X031,2024-03-28,recomposition
+X032,2023-06-09,recomposition
+X032,2023-08-04,recomposition
+X033,2023-01-08,strength & performance
+X033,2023-04-30,strength & performance
+X033,2023-07-30,strength & performance
+X033,2023-10-15,strength & performance
+X033,2024-01-07,strength & performance
+X034,2022-09-07,recomposition
+X034,2022-12-21,recomposition
+X034,2023-03-22,recomposition
+X034,2023-05-17,recomposition
+X034,2023-07-19,recomposition
+X034,2023-09-13,recomposition
+X035,2022-11-15,recomposition
+X035,2023-01-17,recomposition
+X035,2023-04-25,recomposition
+X035,2023-07-18,recomposition
+X035,2023-09-12,recomposition
+X036,2024-06-01,recomposition
+X036,2024-08-24,recomposition
+X036,2024-11-23,recomposition
+X037,2022-12-24,hypertrophy
+X037,2023-03-25,hypertrophy
+X037,2023-06-17,hypertrophy
+X037,2023-08-19,hypertrophy
+X037,2023-11-04,hypertrophy
+X037,2023-12-30,hypertrophy
+X038,2024-04-09,strength & performance
+X038,2024-07-16,strength & performance
+X038,2024-10-15,strength & performance
+X039,2024-03-27,recomposition
+X039,2024-06-26,recomposition
+X040,2022-05-12,recomposition
+X040,2022-09-01,recomposition
+X040,2022-12-01,recomposition
+X040,2023-03-09,recomposition
+X040,2023-06-01,recomposition
