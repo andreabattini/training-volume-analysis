@@ -1,0 +1,20 @@
+# Never publish real client data
+PRIVATE_*
+anonymised_clients/
+file_index.csv
+check_log.csv
+extraction_log.csv
+dates_to_fix.csv
+
+# Outputs re-created by the scripts
+example_data/figures/
+example_data/intervals.csv
+example_data/results.csv
+example_data/exercise_map.csv
+example_data/muscle_volume.csv
+example_data/programme_structure.csv
+example_data/waist_phase.csv
+
+__pycache__/
+*.pyc
+~$*
